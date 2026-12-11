@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://vqvennegglalqmtdqbhs.supabase.co; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Discipline · Autorizar acceso</title>
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<main class="cristal">
+  <div class="anillo" aria-hidden="true"></div>
+  <h1>Discipline</h1>
+  <p id="estado" class="secundario">Cargando…</p>
+  <section id="detalle" hidden>
+    <p><strong id="cliente"></strong> quiere acceder a tus metas, tareas y finanzas de Discipline.</p>
+    <dl>
+      <dt>Volverá a</dt><dd id="redirect"></dd>
+      <dt>Permisos</dt><dd id="alcance"></dd>
+    </dl>
+    <p class="terciario">Las fotos de evidencias nunca se comparten. Puedes revocar el acceso cuando quieras.</p>
+    <div class="botones">
+      <button id="negar" class="secundario-btn">Negar</button>
+      <button id="aprobar">Aprobar</button>
+    </div>
+  </section>
+  <button id="entrar" hidden>Entrar con Google</button>
+</main>
+<script src="../vendor/supabase-js-2.120.0.js"></script>
+<script src="../consent.js"></script>
+</body>
+</html>

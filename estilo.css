@@ -1,0 +1,22 @@
+/* Tokens de docs/diseno/sistema.md (cristal sobrio sobre fondo oscuro) */
+:root { --fondo: #141218; --cristal: rgba(33,31,38,.72); --borde: rgba(255,255,255,.12);
+        --t1: #F1EDF5; --t2: #BFB6CC; --t3: #ABA3B9; --acento: #D0BCFF; --sobre-acento: #381E72; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px;
+       font-family: "Space Grotesk", system-ui, sans-serif; color: var(--t1);
+       background: radial-gradient(60% 50% at 20% 20%, #338ced55, transparent 70%),
+                   radial-gradient(50% 50% at 80% 30%, #e24d8b44, transparent 70%),
+                   radial-gradient(60% 60% at 50% 90%, #00a88844, transparent 70%), var(--fondo); }
+.cristal { width: min(440px, 100%); padding: 32px 28px; border-radius: 28px; background: var(--cristal);
+           border: 1px solid var(--borde); backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px); }
+.anillo { width: 56px; height: 56px; border-radius: 50%; border: 6px dotted var(--acento); margin-bottom: 12px; }
+h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: .02em; }
+.secundario { color: var(--t2); } .terciario { color: var(--t3); font-size: 14px; }
+dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; color: var(--t2); font-size: 14px; }
+dd { margin: 0; color: var(--t1); word-break: break-all; }
+.botones { display: flex; gap: 12px; justify-content: flex-end; margin-top: 20px; }
+button { font: inherit; font-weight: 600; border: 0; border-radius: 999px; padding: 12px 22px; cursor: pointer;
+         background: var(--acento); color: var(--sobre-acento); }
+button.secundario-btn { background: transparent; color: var(--t1); border: 1px solid var(--borde); }
+button:disabled { opacity: .5; cursor: default; }
+#entrar { margin-top: 16px; width: 100%; }
